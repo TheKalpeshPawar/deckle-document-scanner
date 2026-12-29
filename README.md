@@ -11,6 +11,24 @@ Deckle turns photos of paper into clean PDFs. It runs on Android and on the Desk
 
 Text recognition runs on the device. The current version is 0.1.0, an early version.
 
+## Screenshots
+
+### Android
+
+| Editor | Filters | Black and white | Crop |
+|---|---|---|---|
+| ![A three-page document in the editor](screenshots/android-editor.png) | ![The filters below the page](screenshots/android-filters.png) | ![An invoice in black and white](screenshots/android-black-and-white.png) | ![The page outline with handles at the corners](screenshots/android-crop.png) |
+
+### Desktop
+
+The editor with the pages on the left and the tools on the right:
+
+![The Desktop editor with an invoice](screenshots/desktop-editor.png)
+
+The crop screen with the detected page:
+
+![The Desktop crop screen](screenshots/desktop-crop.png)
+
 ## Build
 
 You need JDK 21 and the Android SDK.
