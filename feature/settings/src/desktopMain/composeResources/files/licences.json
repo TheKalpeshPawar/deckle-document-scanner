@@ -1,0 +1,298 @@
+[
+    {
+        "name": "androidx.annotation",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "androidx.arch.core",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "androidx.collection",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "androidx.compose.runtime",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "androidx.datastore",
+        "licences": [
+            "Apache-2.0",
+            "BSD-3-Clause"
+        ]
+    },
+    {
+        "name": "androidx.graphics",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "androidx.lifecycle",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "androidx.navigation",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "androidx.navigationevent",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "androidx.room3",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "androidx.savedstate",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "androidx.sqlite",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "at.favre.lib",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "co.touchlab",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "com.github.hypfvieh",
+        "licences": [
+            "MIT"
+        ]
+    },
+    {
+        "name": "com.github.javakeyring",
+        "licences": [
+            "BSD-3-Clause"
+        ]
+    },
+    {
+        "name": "com.squareup.okhttp3",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "com.squareup.okio",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "com.twelvemonkeys.common",
+        "licences": [
+            "BSD-3-Clause"
+        ]
+    },
+    {
+        "name": "com.twelvemonkeys.imageio",
+        "licences": [
+            "BSD-3-Clause"
+        ]
+    },
+    {
+        "name": "de.swiesend",
+        "licences": [
+            "MIT"
+        ]
+    },
+    {
+        "name": "io.insert-koin",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "io.ktor",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "io.sentry",
+        "licences": [
+            "MIT"
+        ]
+    },
+    {
+        "name": "net.java.dev.jna",
+        "licences": [
+            "Apache-2.0",
+            "LGPL-2.1-or-later"
+        ]
+    },
+    {
+        "name": "org.bytedeco",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "org.jetbrains",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "org.jetbrains.androidx.lifecycle",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "org.jetbrains.androidx.navigation",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "org.jetbrains.androidx.navigationevent",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "org.jetbrains.androidx.savedstate",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "org.jetbrains.compose.animation",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "org.jetbrains.compose.components",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "org.jetbrains.compose.desktop",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "org.jetbrains.compose.foundation",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "org.jetbrains.compose.material",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "org.jetbrains.compose.material3",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "org.jetbrains.compose.runtime",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "org.jetbrains.compose.ui",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "org.jetbrains.kotlin",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "org.jetbrains.kotlinx",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "org.jetbrains.runtime",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "org.jetbrains.skiko",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "org.jspecify",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "org.openpnp",
+        "licences": [
+            "BSD-3-Clause"
+        ]
+    },
+    {
+        "name": "org.slf4j",
+        "licences": [
+            "MIT"
+        ]
+    },
+    {
+        "name": "pt.davidafsilva.apple",
+        "licences": [
+            "BSD-2-Clause"
+        ]
+    },
+    {
+        "name": "Leptonica",
+        "licences": [
+            "BSD-2-Clause"
+        ]
+    },
+    {
+        "name": "Tesseract",
+        "licences": [
+            "Apache-2.0"
+        ]
+    }
+]

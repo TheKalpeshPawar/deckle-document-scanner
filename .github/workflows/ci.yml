@@ -1,0 +1,28 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+    paths: ['**', '!docs/**', '!**/*.md', 'docs/design/tokens.json']
+  pull_request:
+    paths: ['**', '!docs/**', '!**/*.md', 'docs/design/tokens.json']
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: 17
+
+      - uses: gradle/actions/setup-gradle@v6
+
+      - name: Build and test
+        run: ./gradlew :androidApp:assembleDebug :composeApp:desktopJar allTests testAndroidHostTest --console=plain

@@ -1,0 +1,25 @@
+pkgname=deckle
+pkgver=${DECKLE_VERSION:?}
+pkgrel=1
+pkgdesc="Scan documents to PDF"
+arch=(x86_64)
+license=(GPL-3.0-only)
+depends=(alsa-lib fontconfig freetype2 gcc-libs glibc hicolor-icon-theme libglvnd libx11 libxext libxi libxrender libxtst xdg-utils)
+options=(!strip !debug)
+
+package() {
+    install -d "$pkgdir/opt/deckle" "$pkgdir/usr/bin"
+    cp -r "${DECKLE_APP:?}/." "$pkgdir/opt/deckle/"
+    rm -f "$pkgdir"/opt/deckle/lib/app/*-windows-x86_64-*.jar
+    local jar
+    for jar in "$pkgdir"/opt/deckle/lib/app/opencv-*.jar; do
+        bsdtar --format zip -cf "$jar.linux" --exclude '*/osx/*' --exclude '*/windows/*' --exclude '*/ARMv*' "@$jar"
+        mv "$jar.linux" "$jar"
+    done
+    chmod -R u=rwX,go=rX "$pkgdir/opt/deckle"
+    ln -s /opt/deckle/bin/Deckle "$pkgdir/usr/bin/deckle"
+    install -Dm644 "$startdir/deckle.desktop" "$pkgdir/usr/share/applications/deckle.desktop"
+    install -Dm644 "$startdir/../deckle.svg" "$pkgdir/usr/share/icons/hicolor/scalable/apps/deckle.svg"
+    install -Dm644 "$startdir/../deckle.png" "$pkgdir/usr/share/icons/hicolor/512x512/apps/deckle.png"
+    install -Dm644 "$startdir/../../../LICENSE" "$pkgdir/usr/share/licenses/deckle/LICENSE"
+}

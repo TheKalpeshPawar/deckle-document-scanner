@@ -1,0 +1,458 @@
+{
+  "formatVersion": 1,
+  "database": {
+    "version": 1,
+    "identityHash": "4ede3518cab3d3ca110cf2791ba124b8",
+    "entities": [
+      {
+        "tableName": "document",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`rowId` INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL, `id` TEXT NOT NULL, `name` TEXT NOT NULL, `createdAt` INTEGER NOT NULL, `updatedAt` INTEGER NOT NULL, `syncMode` TEXT NOT NULL, `driveFileId` TEXT, `syncedVersion` INTEGER, `pendingChange` TEXT)",
+        "fields": [
+          {
+            "fieldPath": "rowId",
+            "columnName": "rowId",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "id",
+            "columnName": "id",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "name",
+            "columnName": "name",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "createdAt",
+            "columnName": "createdAt",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "updatedAt",
+            "columnName": "updatedAt",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "sync.syncMode",
+            "columnName": "syncMode",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "sync.driveFileId",
+            "columnName": "driveFileId",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "sync.syncedVersion",
+            "columnName": "syncedVersion",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "sync.pendingChange",
+            "columnName": "pendingChange",
+            "affinity": "TEXT"
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": true,
+          "columnNames": [
+            "rowId"
+          ]
+        },
+        "indices": [
+          {
+            "name": "index_document_id",
+            "unique": true,
+            "columnNames": [
+              "id"
+            ],
+            "orders": [],
+            "createSql": "CREATE UNIQUE INDEX IF NOT EXISTS `index_document_id` ON `${TABLE_NAME}` (`id`)"
+          },
+          {
+            "name": "index_document_driveFileId",
+            "unique": true,
+            "columnNames": [
+              "driveFileId"
+            ],
+            "orders": [],
+            "createSql": "CREATE UNIQUE INDEX IF NOT EXISTS `index_document_driveFileId` ON `${TABLE_NAME}` (`driveFileId`)"
+          }
+        ]
+      },
+      {
+        "tableName": "document_fts",
+        "createSql": "CREATE VIRTUAL TABLE IF NOT EXISTS `${TABLE_NAME}` USING FTS5(`name`, tokenize=`unicode61 remove_diacritics 2 categories 'L* N* Co Mc Mn'`, content=`document`, content_rowid=`rowId`)",
+        "fields": [
+          {
+            "fieldPath": "name",
+            "columnName": "name",
+            "affinity": "TEXT",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": []
+        },
+        "ftsVersion": "FTS5",
+        "ftsOptions": {
+          "tokenizer": "unicode61",
+          "tokenizerArgs": [
+            "remove_diacritics",
+            "2",
+            "categories",
+            "'L* N* Co Mc Mn'"
+          ],
+          "contentTable": "document",
+          "languageIdColumnName": "",
+          "matchInfo": "FTS4",
+          "notIndexedColumns": [],
+          "prefixSizes": [],
+          "preferredOrder": "ASC",
+          "contentRowId": "rowId",
+          "columnSize": true,
+          "detail": "FULL"
+        },
+        "contentSyncTriggers": [
+          "CREATE TRIGGER IF NOT EXISTS room_fts_content_sync_document_fts_BEFORE_UPDATE BEFORE UPDATE ON `document` BEGIN DELETE FROM `document_fts` WHERE `rowid`=OLD.`rowId`; END",
+          "CREATE TRIGGER IF NOT EXISTS room_fts_content_sync_document_fts_BEFORE_DELETE BEFORE DELETE ON `document` BEGIN DELETE FROM `document_fts` WHERE `rowid`=OLD.`rowId`; END",
+          "CREATE TRIGGER IF NOT EXISTS room_fts_content_sync_document_fts_AFTER_UPDATE AFTER UPDATE ON `document` BEGIN INSERT INTO `document_fts`(`rowid`, `name`) VALUES (NEW.`rowId`, NEW.`name`); END",
+          "CREATE TRIGGER IF NOT EXISTS room_fts_content_sync_document_fts_AFTER_INSERT AFTER INSERT ON `document` BEGIN INSERT INTO `document_fts`(`rowid`, `name`) VALUES (NEW.`rowId`, NEW.`name`); END"
+        ]
+      },
+      {
+        "tableName": "page",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`rowId` INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL, `id` TEXT NOT NULL, `documentId` TEXT NOT NULL, `position` INTEGER NOT NULL, `originalPath` TEXT NOT NULL, `warpedPath` TEXT, `ocrStatus` TEXT NOT NULL, `ocrText` TEXT, `createdAt` INTEGER NOT NULL, `updatedAt` INTEGER NOT NULL, `topLeftX` REAL NOT NULL, `topLeftY` REAL NOT NULL, `topRightX` REAL NOT NULL, `topRightY` REAL NOT NULL, `bottomRightX` REAL NOT NULL, `bottomRightY` REAL NOT NULL, `bottomLeftX` REAL NOT NULL, `bottomLeftY` REAL NOT NULL, `rotation` INTEGER NOT NULL, `flipHorizontal` INTEGER NOT NULL, `flipVertical` INTEGER NOT NULL, `filter` TEXT NOT NULL, `fineRotation` REAL NOT NULL, `keystone_topLeftX` REAL NOT NULL, `keystone_topLeftY` REAL NOT NULL, `keystone_topRightX` REAL NOT NULL, `keystone_topRightY` REAL NOT NULL, `keystone_bottomRightX` REAL NOT NULL, `keystone_bottomRightY` REAL NOT NULL, `keystone_bottomLeftX` REAL NOT NULL, `keystone_bottomLeftY` REAL NOT NULL, FOREIGN KEY(`documentId`) REFERENCES `document`(`id`) ON UPDATE NO ACTION ON DELETE CASCADE )",
+        "fields": [
+          {
+            "fieldPath": "rowId",
+            "columnName": "rowId",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "id",
+            "columnName": "id",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "documentId",
+            "columnName": "documentId",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "position",
+            "columnName": "position",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "originalPath",
+            "columnName": "originalPath",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "warpedPath",
+            "columnName": "warpedPath",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "ocrStatus",
+            "columnName": "ocrStatus",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "ocrText",
+            "columnName": "ocrText",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "createdAt",
+            "columnName": "createdAt",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "updatedAt",
+            "columnName": "updatedAt",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "crop.topLeftX",
+            "columnName": "topLeftX",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "crop.topLeftY",
+            "columnName": "topLeftY",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "crop.topRightX",
+            "columnName": "topRightX",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "crop.topRightY",
+            "columnName": "topRightY",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "crop.bottomRightX",
+            "columnName": "bottomRightX",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "crop.bottomRightY",
+            "columnName": "bottomRightY",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "crop.bottomLeftX",
+            "columnName": "bottomLeftX",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "crop.bottomLeftY",
+            "columnName": "bottomLeftY",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "transform.rotation",
+            "columnName": "rotation",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "transform.flipHorizontal",
+            "columnName": "flipHorizontal",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "transform.flipVertical",
+            "columnName": "flipVertical",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "transform.filter",
+            "columnName": "filter",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "transform.fineRotation",
+            "columnName": "fineRotation",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "transform.keystone.topLeftX",
+            "columnName": "keystone_topLeftX",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "transform.keystone.topLeftY",
+            "columnName": "keystone_topLeftY",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "transform.keystone.topRightX",
+            "columnName": "keystone_topRightX",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "transform.keystone.topRightY",
+            "columnName": "keystone_topRightY",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "transform.keystone.bottomRightX",
+            "columnName": "keystone_bottomRightX",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "transform.keystone.bottomRightY",
+            "columnName": "keystone_bottomRightY",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "transform.keystone.bottomLeftX",
+            "columnName": "keystone_bottomLeftX",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "transform.keystone.bottomLeftY",
+            "columnName": "keystone_bottomLeftY",
+            "affinity": "REAL",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": true,
+          "columnNames": [
+            "rowId"
+          ]
+        },
+        "indices": [
+          {
+            "name": "index_page_id",
+            "unique": true,
+            "columnNames": [
+              "id"
+            ],
+            "orders": [],
+            "createSql": "CREATE UNIQUE INDEX IF NOT EXISTS `index_page_id` ON `${TABLE_NAME}` (`id`)"
+          },
+          {
+            "name": "index_page_documentId_position",
+            "unique": false,
+            "columnNames": [
+              "documentId",
+              "position"
+            ],
+            "orders": [],
+            "createSql": "CREATE INDEX IF NOT EXISTS `index_page_documentId_position` ON `${TABLE_NAME}` (`documentId`, `position`)"
+          },
+          {
+            "name": "index_page_ocrStatus",
+            "unique": false,
+            "columnNames": [
+              "ocrStatus"
+            ],
+            "orders": [],
+            "createSql": "CREATE INDEX IF NOT EXISTS `index_page_ocrStatus` ON `${TABLE_NAME}` (`ocrStatus`)"
+          }
+        ],
+        "foreignKeys": [
+          {
+            "table": "document",
+            "onDelete": "CASCADE",
+            "onUpdate": "NO ACTION",
+            "columns": [
+              "documentId"
+            ],
+            "referencedColumns": [
+              "id"
+            ]
+          }
+        ]
+      },
+      {
+        "tableName": "page_fts",
+        "createSql": "CREATE VIRTUAL TABLE IF NOT EXISTS `${TABLE_NAME}` USING FTS5(`ocrText`, tokenize=`unicode61 remove_diacritics 2 categories 'L* N* Co Mc Mn'`, content=`page`, content_rowid=`rowId`)",
+        "fields": [
+          {
+            "fieldPath": "ocrText",
+            "columnName": "ocrText",
+            "affinity": "TEXT"
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": []
+        },
+        "ftsVersion": "FTS5",
+        "ftsOptions": {
+          "tokenizer": "unicode61",
+          "tokenizerArgs": [
+            "remove_diacritics",
+            "2",
+            "categories",
+            "'L* N* Co Mc Mn'"
+          ],
+          "contentTable": "page",
+          "languageIdColumnName": "",
+          "matchInfo": "FTS4",
+          "notIndexedColumns": [],
+          "prefixSizes": [],
+          "preferredOrder": "ASC",
+          "contentRowId": "rowId",
+          "columnSize": true,
+          "detail": "FULL"
+        },
+        "contentSyncTriggers": [
+          "CREATE TRIGGER IF NOT EXISTS room_fts_content_sync_page_fts_BEFORE_UPDATE BEFORE UPDATE ON `page` BEGIN DELETE FROM `page_fts` WHERE `rowid`=OLD.`rowId`; END",
+          "CREATE TRIGGER IF NOT EXISTS room_fts_content_sync_page_fts_BEFORE_DELETE BEFORE DELETE ON `page` BEGIN DELETE FROM `page_fts` WHERE `rowid`=OLD.`rowId`; END",
+          "CREATE TRIGGER IF NOT EXISTS room_fts_content_sync_page_fts_AFTER_UPDATE AFTER UPDATE ON `page` BEGIN INSERT INTO `page_fts`(`rowid`, `ocrText`) VALUES (NEW.`rowId`, NEW.`ocrText`); END",
+          "CREATE TRIGGER IF NOT EXISTS room_fts_content_sync_page_fts_AFTER_INSERT AFTER INSERT ON `page` BEGIN INSERT INTO `page_fts`(`rowid`, `ocrText`) VALUES (NEW.`rowId`, NEW.`ocrText`); END"
+        ]
+      },
+      {
+        "tableName": "cloud_entry",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`fileId` TEXT NOT NULL, `version` INTEGER NOT NULL, `name` TEXT NOT NULL, `pageCount` INTEGER NOT NULL, PRIMARY KEY(`fileId`))",
+        "fields": [
+          {
+            "fieldPath": "fileId",
+            "columnName": "fileId",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "version",
+            "columnName": "version",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "name",
+            "columnName": "name",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "pageCount",
+            "columnName": "pageCount",
+            "affinity": "INTEGER",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "fileId"
+          ]
+        }
+      }
+    ],
+    "views": [
+      {
+        "viewName": "first_page",
+        "createSql": "CREATE VIEW `${VIEW_NAME}` AS SELECT * FROM page WHERE position = 0"
+      }
+    ],
+    "setupQueries": [
+      "CREATE TABLE IF NOT EXISTS room_master_table (id INTEGER PRIMARY KEY,identity_hash TEXT)",
+      "INSERT OR REPLACE INTO room_master_table (id,identity_hash) VALUES(42, '4ede3518cab3d3ca110cf2791ba124b8')"
+    ]
+  }
+}

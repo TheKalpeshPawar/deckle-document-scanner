@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Deckle
+GenericName=Document Scanner
+Comment=Scan documents to PDF
+Exec=/opt/deckle/bin/Deckle
+Icon=deckle
+Categories=Office;Scanning;
+Keywords=scan;document;pdf;ocr;
+StartupWMClass=com-thekalpeshpawar-documentscanner-MainKt

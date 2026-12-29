@@ -1,0 +1,34 @@
+<resources>
+    <string name="go_back">Go back</string>
+    <string name="search_hint">Search text in documents</string>
+    <string name="before_title">Search your documents</string>
+    <string name="before_body">Type a word from a page, or part of a document's name.</string>
+    <string name="none_title">No matches for "%1$s"</string>
+    <string name="none_body">Check the spelling, or try a word from the document's name.</string>
+    <string name="clear_search">Clear search</string>
+    <plurals name="waiting_title">
+        <item quantity="one">%1$s page isn't searchable yet</item>
+        <item quantity="other">%1$s pages aren't searchable yet</item>
+    </plurals>
+    <string name="waiting_body">Text recognition is still running. Results are added as it finishes.</string>
+    <plurals name="failed_title">
+        <item quantity="one">%1$s page isn't searchable</item>
+        <item quantity="other">%1$s pages aren't searchable</item>
+    </plurals>
+    <string name="failed_body">Their text couldn't be recognised. Open the page to try again.</string>
+    <plurals name="document_count">
+        <item quantity="one">%1$s document</item>
+        <item quantity="other">%1$s documents</item>
+    </plurals>
+    <plurals name="page_count">
+        <item quantity="one">%1$s page</item>
+        <item quantity="other">%1$s pages</item>
+    </plurals>
+    <string name="counts">%1$s · %2$s</string>
+    <string name="source_text">Text</string>
+    <string name="source_name">Name</string>
+    <string name="source_both">Text and name</string>
+    <string name="page_chip">p. %1$s</string>
+    <string name="open_page">Open page %1$s</string>
+    <string name="more_pages">+%1$s more</string>
+</resources>

@@ -1,0 +1,34 @@
+<resources>
+    <string name="export">Export</string>
+    <string name="go_back">Go back</string>
+    <string name="format">Format</string>
+    <string name="format_pdf">PDF</string>
+    <string name="format_images">Images</string>
+    <string name="pages">Pages</string>
+    <plurals name="all_pages">
+        <item quantity="one">The only page</item>
+        <item quantity="other">All %1$s pages</item>
+    </plurals>
+    <string name="selected_pages">Selected pages</string>
+    <string name="size_kilobytes">About %1$s KB</string>
+    <string name="size_megabytes">About %1$s MB</string>
+    <string name="size_unknown">Calculating size</string>
+    <string name="no_pages_selected">Choose at least one page</string>
+    <string name="save_pdf">Save PDF</string>
+    <string name="save_images">Save images</string>
+    <string name="share">Share</string>
+    <string name="exporting">Exporting · page %1$s of %2$s</string>
+    <string name="saving">Saving</string>
+    <string name="can_leave">You can leave this screen. The export continues.</string>
+    <string name="cancel_export">Cancel export</string>
+    <string name="saved_file">Saved %1$s</string>
+    <plurals name="saved_images">
+        <item quantity="one">Saved %1$s image</item>
+        <item quantity="other">Saved %1$s images</item>
+    </plurals>
+    <string name="open">Open</string>
+    <string name="no_app_to_open">No app on this device can open this file.</string>
+    <string name="failed_disk_full">Couldn't save. There isn't enough space.</string>
+    <string name="failed_missing">Couldn't export. The image of a page is missing on this device.</string>
+    <string name="failed">Couldn't save the export. Try again.</string>
+</resources>

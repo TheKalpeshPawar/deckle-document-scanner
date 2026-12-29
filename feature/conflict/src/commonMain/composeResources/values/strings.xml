@@ -1,0 +1,17 @@
+<resources>
+    <string name="title">Which version of "%1$s" do you want to keep?</string>
+    <string name="body">It was changed on two devices. The other version will be deleted.</string>
+    <string name="this_device">This device</string>
+    <string name="google_drive">Google Drive</string>
+    <string name="edited">Edited %1$s</string>
+    <string name="keep">Keep this version</string>
+    <string name="later">Decide later</string>
+    <plurals name="pages">
+        <item quantity="one">%1$s page</item>
+        <item quantity="other">%1$s pages</item>
+    </plurals>
+    <string name="notification_channel">Sync</string>
+    <string name="notification_title">Choose a version</string>
+    <string name="notification_text">"%1$s" was changed on two devices.</string>
+    <string name="notification_text_many">%1$s documents were changed on two devices.</string>
+</resources>

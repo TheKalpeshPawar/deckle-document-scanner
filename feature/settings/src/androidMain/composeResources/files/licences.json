@@ -1,0 +1,485 @@
+[
+    {
+        "name": "androidx.activity",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "androidx.annotation",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "androidx.appcompat",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "androidx.arch.core",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "androidx.autofill",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "androidx.camera",
+        "licences": [
+            "Apache-2.0",
+            "BSD-3-Clause"
+        ]
+    },
+    {
+        "name": "androidx.camera.featurecombinationquery",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "androidx.camera.viewfinder",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "androidx.collection",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "androidx.compose.animation",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "androidx.compose.foundation",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "androidx.compose.material",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "androidx.compose.material3",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "androidx.compose.runtime",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "androidx.compose.ui",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "androidx.concurrent",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "androidx.core",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "androidx.cursoradapter",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "androidx.customview",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "androidx.datastore",
+        "licences": [
+            "Apache-2.0",
+            "BSD-3-Clause"
+        ]
+    },
+    {
+        "name": "androidx.drawerlayout",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "androidx.emoji2",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "androidx.exifinterface",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "androidx.fragment",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "androidx.graphics",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "androidx.interpolator",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "androidx.lifecycle",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "androidx.loader",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "androidx.navigation",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "androidx.navigationevent",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "androidx.profileinstaller",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "androidx.resourceinspection",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "androidx.room",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "androidx.room3",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "androidx.savedstate",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "androidx.sqlite",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "androidx.startup",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "androidx.tracing",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "androidx.vectordrawable",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "androidx.versionedparcelable",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "androidx.viewpager",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "androidx.window",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "androidx.work",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "co.touchlab",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "com.abovevacant",
+        "licences": [
+            "MIT"
+        ]
+    },
+    {
+        "name": "com.google.android.datatransport",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "com.google.android.gms",
+        "licences": [
+            "Android Software Development Kit License",
+            "ML Kit Terms of Service"
+        ]
+    },
+    {
+        "name": "com.google.android.odml",
+        "licences": [
+            "Android Software Development Kit License"
+        ]
+    },
+    {
+        "name": "com.google.auto.value",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "com.google.code.findbugs",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "com.google.dagger",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "com.google.errorprone",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "com.google.firebase",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "com.google.guava",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "com.google.mlkit",
+        "licences": [
+            "ML Kit Terms of Service"
+        ]
+    },
+    {
+        "name": "com.squareup.okhttp3",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "com.squareup.okio",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "io.insert-koin",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "io.ktor",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "io.sentry",
+        "licences": [
+            "MIT"
+        ]
+    },
+    {
+        "name": "jakarta.inject",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "javax.inject",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "org.checkerframework",
+        "licences": [
+            "MIT"
+        ]
+    },
+    {
+        "name": "org.jetbrains",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "org.jetbrains.androidx.lifecycle",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "org.jetbrains.androidx.navigation",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "org.jetbrains.androidx.navigationevent",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "org.jetbrains.androidx.savedstate",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "org.jetbrains.compose.animation",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "org.jetbrains.compose.components",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "org.jetbrains.compose.foundation",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "org.jetbrains.compose.material",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "org.jetbrains.compose.material3",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "org.jetbrains.compose.runtime",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "org.jetbrains.compose.ui",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "org.jetbrains.kotlin",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "org.jetbrains.kotlinx",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "org.jspecify",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "org.opencv",
+        "licences": [
+            "Apache-2.0"
+        ]
+    },
+    {
+        "name": "org.slf4j",
+        "licences": [
+            "MIT"
+        ]
+    }
+]

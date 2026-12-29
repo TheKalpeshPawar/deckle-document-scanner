@@ -1,0 +1,17 @@
+.gradle/
+build/
+.kotlin/
+local.properties
+*.iml
+.idea/
+captures/
+.externalNativeBuild/
+.cxx/
+*.jks
+*.keystore
+google-services.json
+client_secret*.json
+
+.claude/
+.opencode/
+docs/design/.artifact/

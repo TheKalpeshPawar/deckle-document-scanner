@@ -1,0 +1,42 @@
+<resources>
+    <string name="on_this_device">On this device</string>
+    <string name="on_google_drive">On Google Drive</string>
+    <string name="draft">Draft</string>
+    <string name="sync_off">Sync is off</string>
+    <string name="download">Download</string>
+    <plurals name="page_count">
+        <item quantity="one">%1$s page</item>
+        <item quantity="other">%1$s pages</item>
+    </plurals>
+
+    <string name="filter_original">Original</string>
+    <string name="filter_grayscale">Grayscale</string>
+    <string name="filter_black_and_white">B&amp;W</string>
+    <string name="filter_auto_enhance">Enhance</string>
+    <string name="filter_sharpen">Sharpen</string>
+
+    <string name="rename_title">Rename document</string>
+    <string name="name">Name</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="name_empty">Enter a name.</string>
+    <string name="name_too_long">Use at most %1$d characters.</string>
+    <string name="name_control_character">Use a name without line breaks or tabs.</string>
+
+    <string name="error_no_internet">You're offline. Check your connection and try again.</string>
+    <string name="error_timeout">This is taking too long. Try again.</string>
+    <string name="error_sign_in">Sign in to Google again to continue.</string>
+    <string name="error_server">Google Drive isn't responding. Try again later.</string>
+    <string name="error_not_found">This file no longer exists.</string>
+    <string name="error_disk_full">There isn't enough space on this device.</string>
+    <string name="error_unsupported_format">This image can't be opened.</string>
+    <string name="sync_waits_for_wifi">Waiting for Wi-Fi.</string>
+    <string name="sync_drive_full">Your Google Drive is full.</string>
+    <string name="sync_changed">The document changed on Google Drive at the same moment. Try again.</string>
+    <string name="sync_gone">The document is no longer on Google Drive.</string>
+    <string name="sync_damaged">The copy on Google Drive is damaged.</string>
+    <string name="sign_in_failed">Couldn't connect to Google. Try again.</string>
+    <string name="sign_in_no_access">Allow access to the app's own folder on Google Drive to sync.</string>
+    <string name="sign_in_unavailable">Google sign-in isn't available on this device.</string>
+    <string name="error_unknown">Something went wrong. Try again.</string>
+</resources>

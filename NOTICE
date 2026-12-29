@@ -1,0 +1,26 @@
+Deckle: Document Scanner
+Copyright (c) 2026 Kalpesh Pawar
+https://github.com/TheKalpeshPawar/deckle-document-scanner
+
+This program is free software: you can redistribute it and/or modify it under
+the terms of version 3 of the GNU General Public License as published by the
+Free Software Foundation. The licence is in the file LICENSE.
+
+This program is distributed in the hope that it will be useful, but WITHOUT ANY
+WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A
+PARTICULAR PURPOSE. See the GNU General Public License for more details.
+
+Additional term under section 7(b) of the GNU General Public License:
+copies and modified versions must keep the copyright notice above, with the
+name of the author and the link to the original project, in this file. A version
+with a user interface must also show them in its legal notices.
+
+Additional permission under section 7 of the GNU General Public License:
+if you modify this program, or any covered work, by linking or combining it with
+Google ML Kit or Google Play services (or a modified version of those
+libraries), the licensors of this program grant you additional permission to
+convey the resulting work.
+
+Libraries, fonts and icons of third parties remain under their own licences. The
+app lists them under Settings, Licences. The licences of the font IBM Plex and
+the Lucide icons are in core/designsystem/licenses.
