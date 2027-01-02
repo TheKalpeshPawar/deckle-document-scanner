@@ -15,9 +15,9 @@ Text recognition runs on the device. The current version is 0.1.0, an early vers
 
 ### Android
 
-| Editor | Filters | Black and white | Crop |
-|---|---|---|---|
-| ![A three-page document in the editor](screenshots/android-editor.png) | ![The filters below the page](screenshots/android-filters.png) | ![An invoice in black and white](screenshots/android-black-and-white.png) | ![The page outline with handles at the corners](screenshots/android-crop.png) |
+| Editor | Filters | Black and white | Crop | Magnifier |
+|---|---|---|---|---|
+| ![A three-page document in the editor](screenshots/android-editor.png) | ![The filters below the page](screenshots/android-filters.png) | ![An invoice in black and white](screenshots/android-black-and-white.png) | ![The page outline with handles at the corners](screenshots/android-crop.png) | ![A magnifier above the corner that is being dragged](screenshots/android-magnifier.png) |
 
 ### Desktop
 
